@@ -1,0 +1,35 @@
+# PhoneCraft
+
+**One phone number for your laptop and your phone. Bring your own provider.**
+
+Imagine ringing a plumber from your Linux laptop. They miss the call and text back: “Can I call you in ten?” You type “Yep”, close the lid and head out. Ten minutes later, your Android phone rings.
+
+Same number, all the way through. The plumber never has to install an app.
+
+That’s what I want to build with PhoneCraft: an open-source phone app for calling ordinary landlines and mobiles, receiving calls and exchanging SMS. Linux and Android first, then macOS and Windows.
+
+**Early prototype · No download yet.** This repository is the project home. The source isn’t published yet, and there’s no carrier connection or emergency calling.
+
+## What works so far
+
+A local prototype has two handsets in separate browser tabs on one computer. They can ring each other, carry two-way audio, mute, hold, resume and hang up. They also exchange local test messages. A command-line tool can watch events, read the test inbox and estimate how many SMS parts a message would use.
+
+One little detail I like: if a curly apostrophe turns one SMS into three, the composer offers to straighten the quotes and shows the saving. It won’t change your text without asking.
+
+## The next test
+
+Can one number do all four things reliably with a third-party app: make a call, receive a call, send a text and receive the reply?
+
+The plan is to use SIP for calls and a provider’s supported messaging interface for SMS. A SIP account alone doesn’t guarantee texting. Incoming calls also have to ring when the phone is locked and the laptop is asleep.
+
+I want the same controls available to scripts, too. You should be able to pause your music when the phone rings without giving another service your call history.
+
+## Privacy
+
+The aim is to keep your contacts and history on your devices, with no separate PhoneCraft account. Ordinary phone calls and SMS still pass through carriers. They don’t become anonymous or end-to-end encrypted just because you use a different app.
+
+## Interested?
+
+Star the project to find it again, or [open an issue](https://github.com/codeiou/PhoneCraft/issues) with a calling or texting workflow you’d like to see supported. If you already use one number for SIP calls and two-way SMS, the provider, country and public documentation would be especially useful. Please leave out phone numbers, credentials, message contents and call logs.
+
+PhoneCraft is an independent project.
