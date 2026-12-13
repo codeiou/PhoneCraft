@@ -8,7 +8,7 @@ Same number, all the way through. The plumber never has to install an app.
 
 That’s what I want to build with PhoneCraft: an open-source phone app for calling ordinary landlines and mobiles, receiving calls and exchanging SMS. Linux and Android first, then macOS and Windows.
 
-**Early prototype · No download yet.** This repository is the project home. The source isn’t published yet, and there’s no carrier connection or emergency calling.
+**Early prototype · No download yet.** The source isn’t published yet. Today’s prototype connects two local test lines only. It can’t call real numbers, including emergency services, or send carrier SMS.
 
 ## What works so far
 
@@ -20,7 +20,9 @@ One little detail I like: if a curly apostrophe turns one SMS into three, the co
 
 Can one number do all four things reliably with a third-party app: make a call, receive a call, send a text and receive the reply?
 
-The plan is to use SIP for calls and a provider’s supported messaging interface for SMS. A SIP account alone doesn’t guarantee texting. Incoming calls also have to ring when the phone is locked and the laptop is asleep.
+The plan is to connect to your SIP provider using a number they route to you (often called a DID). Your provider would handle calls to and from the phone network. Two-way SMS needs support on that same number. Some providers also route emergency calls, but a number alone doesn’t guarantee that service.
+
+First, get one number working reliably: clear audio both ways, a working microphone and incoming calls that ring even when the phone is locked. Later, where the provider makes sent and received messages available, you should be able to pick up the same text conversation on either device.
 
 I want the same controls available to scripts, too. You should be able to pause your music when the phone rings without giving another service your call history.
 
