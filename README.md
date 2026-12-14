@@ -32,4 +32,8 @@ The aim is to keep your contacts and history on your devices, with no separate P
 
 Star the project to find it again, or [open an issue](https://github.com/codeiou/PhoneCraft/issues) with a calling or texting workflow you’d like to see supported. If you already use one number for SIP calls and two-way SMS, the provider, country and public documentation would be especially useful. Please leave out phone numbers, credentials, message contents and call logs.
 
+## Thanks
+
+A shout-out to [u/Ok-Brick-6250](https://www.reddit.com/user/Ok-Brick-6250/), who shares the credit for the name. They floated it on r/ArtCraftAI in [“Skypecraft or phonecraft”](https://www.reddit.com/r/ArtCraftAI/comments/1yjdqag/skypecraft_or_phonecraft/).
+
 PhoneCraft is an independent project.
